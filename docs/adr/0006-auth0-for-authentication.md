@@ -1,9 +1,9 @@
 # 0006. Auth0 for authentication, with Amazon Cognito as the exit path
 
-- **Status:** Proposed
+- **Status:** Accepted
 - **Date:** 2026-12-24
 
-If accepted, this replaces one point of [ADR 0002](0002-rust-api-and-nextjs-frontend.md): "Authentication (argon2 passwords, OAuth with GitHub/Google, session cookies) is owned by the API". The rest of ADR 0002 still applies.
+This replaces one point of [ADR 0002](0002-rust-api-and-nextjs-frontend.md): "Authentication (argon2 passwords, OAuth with GitHub/Google, session cookies) is owned by the API". The rest of ADR 0002 still applies.
 
 ## Context
 
