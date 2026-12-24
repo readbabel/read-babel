@@ -1,6 +1,6 @@
 # 0002. Rust backend API and Next.js frontend
 
-- **Status:** Accepted
+- **Status:** Accepted; the authentication decision is superseded by [0006](0006-auth0-for-authentication.md)
 - **Date:** 2026-12-03
 
 ## Context
@@ -23,7 +23,7 @@ Frontend and backend are built by different volunteers, often in parallel. The A
   - breaking changes against `main` are detected (`oasdiff`) and must be called out in the pull request;
   - the running API is tested against the spec (`schemathesis` contract tests), so the Rust code cannot drift from the approved contract.
 - The TypeScript client used by the frontend is generated from the spec (`openapi-typescript`). Because the spec exists first, the frontend can start against a mock server (`prism`) while the backend is still being written.
-- Authentication (argon2 passwords, OAuth with GitHub/Google, session cookies) is owned by the API.
+- ~~Authentication (argon2 passwords, OAuth with GitHub/Google, session cookies) is owned by the API.~~ Superseded by [ADR 0006](0006-auth0-for-authentication.md): Auth0 manages user accounts and login, and the API validates the access tokens it issues. Permissions stay in the API.
 - The whole stack runs locally with one `docker compose up`.
 
 ## Consequences
